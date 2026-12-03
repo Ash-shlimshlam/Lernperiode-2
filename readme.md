@@ -75,3 +75,5 @@ Heute habe ich zuerst alle meine Charakteren hingefügt. Dann habe ich mich ents
  - [ ] Ich möchte die Sub-Titeln verbessern mit Farbe und Aussehen (Text format)
 
  - [ ] Ich möchte den Aussehens des Buttons verbessern (Farbe, Platzierung)
+
+Ich habe zuerst mit den Titeln jedes Charakternamens angefangen, dass nahm mir viel Zeit, weil ich habe gemerkt, dass auch wenn den Code kein Fehlern hatte. Ich habe dann gemerkt, dass ich einige Schreibfehlern gemacht habe und dies gab kein Fehlern weil sie im Anführung Zeichen stehen. Ich habe das dann verbessert.
