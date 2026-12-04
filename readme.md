@@ -70,10 +70,19 @@ Zuletzt habe ich ein extra Charakter hingefügt, das gab mir keine Probleme.
 Heute habe ich zuerst alle meine Charakteren hingefügt. Dann habe ich mich entschieden für eine Farbe Kombination für meine  Projekt welches passend wäre. Ich habe mich informiert, wie ich die Gestalten verbessern kann und habe zuerst dies mit den Hintergrund geschrieben und dan denn Farbe gewählt. 
 
 ## 4.12.2026
- - [ ] Ich möchte an den Gestalten des Titels arbeiten mit Bezug der Farbwahl(mit Hex code).
+ - [x] Ich möchte an den Gestalten des Titels arbeiten mit Bezug der Farbwahl(mit Hex code).
 
- - [ ] Ich möchte die Sub-Titeln verbessern mit Farbe und Aussehen (Text format)
+ - [x] Ich möchte die Sub-Titeln verbessern mit Farbe und Aussehen (Text format)
 
- - [ ] Ich möchte den Aussehens des Buttons verbessern (Farbe, Platzierung)
+ - [x] Ich möchte den Aussehens des Buttons verbessern (Farbe, Platzierung)
 
-Ich habe zuerst mit den Titeln jedes Charakternamens angefangen, dass nahm mir viel Zeit, weil ich habe gemerkt, dass auch wenn den Code kein Fehlern hatte. Ich habe dann gemerkt, dass ich einige Schreibfehlern gemacht habe und dies gab kein Fehlern weil sie im Anführung Zeichen stehen. Ich habe das dann verbessert.
+Ich habe zuerst mit den Titeln jedes Charakternamens angefangen, dass nahm mir viel Zeit, weil ich habe gemerkt, dass auch wenn den Code kein Fehlern hatte. Ich habe dann gemerkt, dass ich einige Schreibfehlern gemacht habe und dies gab kein Fehlern weil sie im Anführung Zeichen stehen. Ich habe das dann verbessert. 
+Ich habe eine "Box" für jede Charakter erstellt, wo es ihre Name steht (Titel), mit charakter number(sub-titel) und die Buttons.
+Für jetzt, wenn man an den Cursor auf einem Box leigt, hebt es sich auf. 
+Ich habe mich auf eine Pinke und Türkis farbkombination gewählt.
+
+## 11.12.2026
+- [ ] Ich möchte, dass den Buttons sich aufheben, wenn den Cursor darauf liegt.
+- [ ] Ich möchte die Kopfzeile programmieren
+- [ ] Ich möchte den Buttons weiter gestalten
+- [ ] Wenn das alles fertig ist, möchte ich sehen was ich nun verbessern möchte, inklusive Meinungen von anderen und was ich noch hinfügen kann/soll.
