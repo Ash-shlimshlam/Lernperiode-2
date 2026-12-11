@@ -86,3 +86,16 @@ Ich habe mich auf eine Pinke und Türkis farbkombination gewählt.
 - [ ] Ich möchte die Kopfzeile programmieren
 - [ ] Ich möchte den Buttons weiter gestalten
 - [ ] Wenn das alles fertig ist, möchte ich sehen was ich nun verbessern möchte, inklusive Meinungen von anderen und was ich noch hinfügen kann/soll.
+
+Ich musste zuerst meine Visual Studio account erneuern. Wenn das fertig war habe ich mich mit dem Buttons fokussiert und habe den Gestaltung verbessert und es codiert, dass wenn den Cursor darauf liegt, ändert es sich den Farbe.
+Ich habe dan den Kopfzeile codiert.
+
+## 18.12.2026
+
+- [ ] Ich möchte mit dem Farbe "experiementieren" und schauen was mich am meisten gefällt
+
+- [ ] Ich möchte den kleine Details verbessern. z.B das Grösse des Character-grid verbessern
+
+- [ ] Ich möchte den Reihenfolge des Characteren anpassen, da ich es nicht mag wie es in eine zufälligen Reihenfolg ist. Ich möchte es alphabetisch organisieren
+
+- [ ] Ich möchte an den Abschluss des Programms arbeiten
