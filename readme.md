@@ -82,8 +82,8 @@ Für jetzt, wenn man an den Cursor auf einem Box leigt, hebt es sich auf.
 Ich habe mich auf eine Pinke und Türkis farbkombination gewählt.
 
 ## 11.12.2026
-- [ ] Ich möchte, dass den Buttons sich aufheben, wenn den Cursor darauf liegt.
-- [ ] Ich möchte die Kopfzeile programmieren
+- [x] Ich möchte, dass den Buttons sich aufheben, wenn den Cursor darauf liegt.
+- [x] Ich möchte die Kopfzeile programmieren
 - [ ] Ich möchte den Buttons weiter gestalten
 - [ ] Wenn das alles fertig ist, möchte ich sehen was ich nun verbessern möchte, inklusive Meinungen von anderen und was ich noch hinfügen kann/soll.
 
